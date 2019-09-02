@@ -7,7 +7,7 @@
  //变量
  var id = 10;
  Expression<Func<User, bool>> expression2 = s => s.Id == id;
- //多级变量:支持n及访问
+ //多级变量:支持n级别访问
  Expression<Func<User, bool>> expression3 = s => s.CreateTime == DateTime.Now.Date;
  //函数：性能较差不推荐
  Expression<Func<User, bool>> expression4 = s => s.CreateTime == DateTime.Now.AddDays(1);
@@ -18,3 +18,6 @@
 ```
 
 2. Operator：中定义了数据库操作符：like、in、regexp。
+|  dbms      |  dapper.linq|
+|  ----      | ----        |
+|  like      |             |
