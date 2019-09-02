@@ -18,6 +18,7 @@
 ```
 
 2. Operator：中定义了数据库操作符：like、in、regexp。
+
 | mysql | dapper.linq |
 | :-----:| :----: | 
 | like | Contains、EndsWith、StartsWith |。
