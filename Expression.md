@@ -16,11 +16,17 @@
  var sql = ExpressionUtil.BuildExpression(expression1, param);
 
 ```
+2. Operator：中定义了数据库操作符：like、in、regexp...。
 
-2. Operator：中定义了数据库操作符：like、in、regexp。
-
-| mysql | dapper.linq |
+| dbms| dapper.linq |
 | :-----:| :----: | 
-| like | Contains、EndsWith、StartsWith |。
-| not like | NotContains、NotEndsWith、NotStartsWith |
+| like | Contains、EndsWith、StartsWith |
+| betweent| Between |
+| in | in |
+| any| Any |
+| all| All |
+| exists | Exists |
+| regexp | Regexp |
+| is null| IsNull|
+
 
