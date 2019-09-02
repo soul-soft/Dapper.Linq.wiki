@@ -1,4 +1,4 @@
-1. ExpressionUtil：是整个Dapper.Linq的核心类。整个负责整个框架表达式的解析工作。
+### 1. ExpressionUtil：是整个Dapper.Linq的核心类。整个负责整个框架表达式的解析工作。
 
 ``` C#
 
@@ -16,7 +16,7 @@
  var sql = ExpressionUtil.BuildExpression(expression1, param);
 
 ```
-2. Operator：中定义了数据库操作符：like、in、regexp...。
+### 2. Operator：中定义了数据库操作符：like、in、regexp...。
 
 | dbms| dapper.linq |
 | :-----:| :----: | 
