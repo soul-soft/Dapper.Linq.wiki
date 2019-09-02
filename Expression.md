@@ -19,7 +19,7 @@
 ### 2. Operator：中定义了数据库操作符：like、in、regexp...。
 
 | dbms| dapper.linq |
-| :-----:| :----: | 
+| :-----:| :---- | 
 | like | Contains、EndsWith、StartsWith |
 | betweent| Between |
 | in | in |
